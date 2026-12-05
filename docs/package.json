@@ -19,7 +19,7 @@
     "@docusaurus/faster": "3.10.2",
     "@docusaurus/preset-classic": "3.10.2",
     "@mdx-js/react": "^3.0.0",
-    "@wethegit/react-gallery": "^6.0.0-beta.0",
+    "@wethegit/react-gallery": "file:..",
     "clsx": "^2.0.0",
     "docusaurus-plugin-sass": "^0.2.7",
     "prism-react-renderer": "^2.3.0",

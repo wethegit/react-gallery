@@ -19,9 +19,6 @@
     },
     "./style.css": "./dist/style.css"
   },
-  "workspaces": [
-    "docs"
-  ],
   "scripts": {
     "prepare": "husky",
     "start": "vite",
@@ -34,11 +31,11 @@
     "changeset": "changeset",
     "version": "changeset version",
     "release": "npm run build && changeset publish",
-    "docs:start": "npm run start --workspace=docs",
-    "docs:build": "npm run build --workspace=docs",
-    "docs:serve": "npm run serve --workspace=docs",
-    "docs:clear": "npm run clear --workspace=docs",
-    "docs:deploy": "npm run deploy --workspace=docs"
+    "docs:start": "npm run start --prefix docs",
+    "docs:build": "npm run build --prefix docs",
+    "docs:serve": "npm run serve --prefix docs",
+    "docs:clear": "npm run clear --prefix docs",
+    "docs:deploy": "npm run deploy --prefix docs"
   },
   "publishConfig": {
     "access": "public"
