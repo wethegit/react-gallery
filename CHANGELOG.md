@@ -1,5 +1,24 @@
 # @wethegit/react-gallery
 
+## 6.0.0
+
+### Major Changes
+
+- d688c09: - Converts the package to TypeScript.
+  - Updates docs with TypeScript examples.
+  - Requires React 19, dropping support for React 17 and 18.
+  - Fixes swiping via touch/pointer
+  - Adds support for passing refs directlty as props
+  - Adds style prop option to pass style properties without overriding the exisiting ones.
+
+### Minor Changes
+
+- b025b81: Inactive gallery items are now `inert` by default, so their content can't be focused. Pass `inert={false}` to `GalleryItem` to opt out.
+
+### Patch Changes
+
+- d688c09: Prevents multi-touch/pointer interactions from glitching gallery drag state. Outlined here: https://github.com/wethegit/react-gallery/issues/115
+
 ## 6.0.0-beta.1
 
 ### Patch Changes
